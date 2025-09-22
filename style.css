@@ -1,0 +1,56 @@
+p
+{
+    font-size: 25px;
+    font-family:Georgia, 'Times New Roman', Times, serif;
+color: rgb(17, 0, 255);
+ text-align: center;
+margin-top:5vh ;
+transition: color 0.5S;
+}
+p:hover
+{color:rgb(255, 230, 0);}
+
+h1
+{
+ text-align: center;
+margin-top:30vh ;
+font-size: 26px;
+color: rgb(17, 0, 255);
+transition: color 0.5S;
+}
+h1:hover{
+    color:rgb(238, 255, 0);
+}
+h2{
+font-size:25px ;
+color: rgb(255, 238, 0);
+
+
+
+}
+ul
+{
+color: rgb(251, 255, 0);
+
+}
+li
+{
+color: rgb(251, 255, 0);
+
+}
+input
+{
+background-color: rgb(251, 255, 0);
+}
+.ggggg
+{transform:translate(400px)}
+
+
+
+
+body
+{
+
+background:conic-gradient( from 180deg,rgb(255, 251, 0),rgb(251, 255, 0) ,rgb(17, 0, 255),rgb(38, 0, 255),rgb(251, 255, 2),rgb(251, 255, 2),rgb(25, 0, 255),rgb(25, 0, 255),rgb(238, 255, 0),rgb(255, 251, 0));
+
+}

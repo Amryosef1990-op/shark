@@ -1,0 +1,4 @@
+االلينك الربط بين ال css,html
+<link rel="stylesheet" href="style.css">
+االلينك الربط بين ال java,html
+<script src="script.js">
